@@ -32,7 +32,12 @@ Funcion imprimirsuma(mensaje)
 FinFuncion
 
 Algoritmo suma
-	Definir numero1, numero2, numero3, numero4, numero5, total Como Entero
+	Definir numero1 Como Entero
+	Definir numero2 Como Entero
+	Definir numero3 Como Entero
+	Definir numero4 Como Entero
+	Definir numero5 Como Entero
+	Definir total Como Entero
     Definir mensaje Como Caracter
 	asignarnumeros(numero1,numero2,numero3,numero4,numero5)
 	total = totalnumeros(numero1,numero2,numero3,numero4,numero5)
